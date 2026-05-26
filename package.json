@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "firebase": "^12.12.0"
+  }
+}
